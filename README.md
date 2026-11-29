@@ -1,5 +1,7 @@
 # Antenne WiFi à balayage horizontal
 
+![spé esc](https://img.shields.io/badge/SP%C3%89CIALIT%C3%89-ESC-red?style=for-the-badge)
+
 **Projet Circuit ESC 2026-2027 M. Martin**
 
 ## Cahier des charges :    
