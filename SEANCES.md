@@ -16,3 +16,9 @@ Nombre d’antennes élémentaires ? 4 ?
 
 2 groupes de travail : Antenne & Butler
 Début de simulation & tests sous ADS (choix substrat Roger ou JLCPCB pour matrice butler)     
+
+# Seance 3
+
+Patch : difficultés sur la bp : air-gap patch choisi
+
+# Seance 4
